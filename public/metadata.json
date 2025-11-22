@@ -1,0 +1,8 @@
+{
+  "name": "FitMind",
+  "description": "Seu companheiro de fitness completo impulsionado por IA para monitorar treinos, dieta, composição corporal e evolução cardiovascular.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
